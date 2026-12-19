@@ -1,0 +1,10 @@
+Put your copy of the Xbox disc image here:
+
+  Suffering, The - Ties That Bind (USA, Europe) (En,Fr).iso
+
+Full path on the phone:
+  /storage/emulated/0/tiesthatbind/
+
+The app scans this folder (and one subfolder deep) for .iso files automatically.
+This folder is also used for app logs, settings and the virtual HDD:
+  logs/suffering.log

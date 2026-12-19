@@ -1,0 +1,70 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.suffering.recomp"
+    compileSdk 34
+    ndkVersion "27.2.12479018"
+
+    defaultConfig {
+        applicationId "com.suffering2.recomp"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0-ttb-android"
+        ndk {
+            abiFilters "arm64-v8a"
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    flavorDimensions "lang"
+    productFlavors {
+        ru {
+            dimension "lang"
+            buildConfigField "String", "APP_LANG", "\"ru\""
+            versionNameSuffix "-ru"
+        }
+        en {
+            dimension "lang"
+            buildConfigField "String", "APP_LANG", "\"en\""
+            versionNameSuffix "-en"
+        }
+    }
+
+    sourceSets {
+        main {
+            // The native library is built by android/CMakeLists.txt (see build_native.sh) and copied here,
+            // so Gradle only packages it together with the Java shell.
+            jniLibs.srcDir "${rootDir}/native-libs"
+        }
+    }
+
+    buildTypes {
+        debug {
+            debuggable true
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging true
+        }
+    }
+}
