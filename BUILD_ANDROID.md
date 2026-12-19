@@ -97,7 +97,7 @@ Release APKs are unsigned unless configured with your own signing keystore
 - **DXT texture CPU decode fix** (`XboxXBERecomp/runtime/gpu/texture.cpp`): on mobile GPUs without BCn support (e.g. Mali) textures are decoded on CPU; the block stride used `f.bits / 8` instead of `f.bits` (8 bytes for DXT1, 16 for DXT3/5), which garbled all DXT textures/fonts. Fixed.
 - **Xbox Live service enumeration bypass** (`src/game/ttb_fixes.cpp`): the HLE `XOnlineStartup` stub leaves the guest XONLINE singleton null, so the next service query fails with `0x80150005` and the game hits an `int3` assert. `sub_002FD676` is hooked to return success with an empty service list.
 - **Gameplay-only touch pad**: D3D draw hooks call `gpu::Note3DDraw()` for depth-tested 3D draws; `gpu::Is3DGameplayActive()` drives the Android touch overlay so menus show only the Edit/Back pills while the full pad appears once the 3D world is playable.
-- **TTB touch layout** (`TouchControlsView`): labels/keys match the Xbox TTB default controls (A Jump, B Melee, X Use, Y Weapon, RT Fire, LT Throw, D-pad Up View, Down Reload, Right Thrown weapon, R3 Flashlight, Start Menu, Back Archives, Black Heal, L3 Crouch, LT Throw); menu gestures; menu gestures: tap = A, swipe = D-pad, Back pill = B.
+- **TTB touch layout** (`TouchControlsView`): labels/keys match the Xbox TTB default controls (A Jump, B Melee, X Use, Y Swap weapon, X Use/Take, RT Fire, LT Throw, D-pad Up View, Down Reload, Right Thrown weapon, R3 Flashlight, Start Menu, Back Archives, Black Heal, L3 Crouch, LT Throw); menu gestures; menu gestures: tap = A, swipe = D-pad, Back pill = B.
 - **App data folder**: `--appdir=/storage/emulated/0/tiesthatbind` — logs/settings/hdd are in the same user-accessible folder as the ISO.
 
 ## Notes

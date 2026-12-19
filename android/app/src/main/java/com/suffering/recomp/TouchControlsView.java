@@ -218,7 +218,8 @@ final class TouchControlsView extends View {
         buttons.add(new Button("melee", Lang.t("УДАР", "MELEE"), SHAPE_CIRCLE, 0, 1, 0xFFFF6B6B, 32f, 0f, 174f, 158f, false));
         buttons.add(new Button("throw", Lang.t("БРОСОК", "THROW"), SHAPE_CIRCLE, 0, 6, 0xFFFFC857, 32f, 0f, 272f, 110f, false));
         buttons.add(new Button("crouch", Lang.t("ПРИСЕСТЬ", "CROUCH"), SHAPE_CIRCLE, BTN_L3, -1, 0xFF7BD88F, 32f, 0f, 430f, 180f, false));
-        buttons.add(new Button("weapon", Lang.t("ОРУЖИЕ", "WEAPON"), SHAPE_CIRCLE, 0, 3, 0xFFC68CFF, 30f, 0f, 264f, 200f, false));
+        buttons.add(new Button("weapon", Lang.t("СМЕНА ОРУЖИЯ", "SWAP WEAPON"), SHAPE_CIRCLE, 0, 3, 0xFFC68CFF, 32f, 0f, 264f, 200f, false));
+        buttons.add(new Button("pickup", Lang.t("ВЗЯТЬ", "TAKE"), SHAPE_CIRCLE, 0, 2, 0xFF66BBFF, 30f, 0f, 430f, 100f, false));
         buttons.add(new Button("heal", Lang.t("ЛЕЧИТЬ", "HEAL"), SHAPE_CIRCLE, 0, 4, 0xFF4FD1C5, 28f, 0f, 354f, 166f, false));
         buttons.add(new Button("thrown", Lang.t("ГРАНАТЫ", "GRENADE"), SHAPE_CIRCLE, BTN_DPAD_RIGHT, -1, 0xFFE0E0E0, 30f, 0f, 360f, 74f, false));
         buttons.add(new Button("view", Lang.t("ВИД", "VIEW"), SHAPE_PILL, BTN_DPAD_UP, -1, 0xFFB8C4D0, 34f, 17f, 316f, 30f, false));
