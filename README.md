@@ -2,6 +2,8 @@
 
 Unofficial Android **arm64** port of **The Suffering: Ties That Bind** (Xbox, 2005, USA/Europe). **Source code is published in this repository.** The base runtime comes from the static-recompilation project [Anthonyp85/TheSuffering-Recomp](https://github.com/Anthonyp85/TheSuffering-Recomp) (The Suffering), adapted for *Ties That Bind* and Android by [alexandercorp287](https://github.com/alexandercorp287). No game ISO, Xbox executable or generated game code is included.
 
+> **See also / См. также:** the first part is also ported to Android — **[The Suffering — Android](https://github.com/alexandercorp287/The-Suffering-Android)**.
+
 ---
 
 ## English
@@ -119,6 +121,8 @@ Unpack the `.7z` archive (it contains `Suffering, The - Ties That Bind (USA, Eur
 ---
 
 ## Русский
+
+> **Первая часть также портирована на Android:** [The Suffering — Android](https://github.com/alexandercorp287/The-Suffering-Android).
 
 ### Что это
 
