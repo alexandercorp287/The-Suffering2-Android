@@ -20,8 +20,8 @@ Open the **[Releases](../../releases)** page and download:
 
 | Build | Description |
 |---|---|
-| `TheSuffering2-Android-1.0.1-EN.apk` | English app interface |
-| `TheSuffering2-Android-1.0.1-RU.apk` | Русский интерфейс приложения |
+| `TheSuffering2-Android-1.0.2-EN.apk` | English app interface |
+| `TheSuffering2-Android-1.0.2-RU.apk` | Русский интерфейс приложения |
 
 ### Requirements
 
@@ -87,8 +87,8 @@ Unpack the `.7z` archive (it contains `Suffering, The - Ties That Bind (USA, Eur
   | **USE** | X | Interact / use |
   | **MELEE** | B | Melee attack |
   | **WEAPON** | Y | Cycle weapon / item |
-  | **CROUCH** | LT | Crouch |
-  | **THROW** | White | Throw weapon / impale attack |
+  | **CROUCH** | L3 | Crouch (press and hold left stick click) |
+  | **THROW** | LT | Throw weapon / impale attack |
   | **VIEW** | D-pad Up | Toggle 1st / 3rd person view |
   | **RELOAD** | D-pad Down | Reload weapon |
   | **GRENADE** | D-pad Right | Change thrown weapon |
@@ -137,8 +137,8 @@ Unpack the `.7z` archive (it contains `Suffering, The - Ties That Bind (USA, Eur
 
 | Сборка | Описание |
 |---|---|
-| `TheSuffering2-Android-1.0.1-RU.apk` | Русский интерфейс приложения |
-| `TheSuffering2-Android-1.0.1-EN.apk` | English app interface |
+| `TheSuffering2-Android-1.0.2-RU.apk` | Русский интерфейс приложения |
+| `TheSuffering2-Android-1.0.2-EN.apk` | English app interface |
 
 ### Требования
 
@@ -204,8 +204,8 @@ Unpack the `.7z` archive (it contains `Suffering, The - Ties That Bind (USA, Eur
   | **ДЕЙСТВИЕ** | X | Взаимодействие / использовать |
   | **УДАР** | B | Ближний бой |
   | **ОРУЖИЕ** | Y | Смена оружия / предмета |
-  | **ПРИСЕСТЬ** | LT | Присесть |
-  | **БРОСОК** | White | Бросок / импейл-атака |
+  | **ПРИСЕСТЬ** | L3 | Присесть (нажать и держать клик левого стика) |
+  | **БРОСОК** | LT | Бросок / импейл-атака |
   | **ВИД** | D-pad вверх | Переключить 1-е / 3-е лицо |
   | **ЗАРЯД** | D-pad вниз | Перезарядка |
   | **ГРАНАТЫ** | D-pad вправо | Смена метательного оружия |
